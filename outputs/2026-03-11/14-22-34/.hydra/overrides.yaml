@@ -1,0 +1,4 @@
+- model.path=D:\LaMa_models\lama-celeba-hq\lama-fourier
+- model.checkpoint=best.ckpt
+- indir=C:\Users\king\AppData\Local\Temp\tmpjbctsnpw
+- outdir=C:\Users\king\AppData\Local\Temp\tmpjbctsnpw

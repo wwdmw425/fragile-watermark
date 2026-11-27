@@ -1,0 +1,4 @@
+- model.path=C:\Users\king\PycharmProjects\watermarking\big-lama
+- model.checkpoint=best.ckpt
+- indir=C:\Users\king\AppData\Local\Temp\tmp6g4ua21u
+- outdir=C:\Users\king\AppData\Local\Temp\tmp6g4ua21u

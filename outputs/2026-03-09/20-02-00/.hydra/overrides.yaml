@@ -1,0 +1,4 @@
+- model.path=D:\LaMa_models\lama-places
+- model.checkpoint=best.ckpt
+- indir=C:\Users\king\AppData\Local\Temp\tmpo_u4spxo
+- outdir=C:\Users\king\AppData\Local\Temp\tmpo_u4spxo
